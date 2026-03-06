@@ -15,14 +15,14 @@ Algorithmic problem-solving exercises in Python.
 
 ## Patterns Covered
 
-**Hash Set** — detect existence or duplicates in O(1) time by storing seen values as you iterate.
+**Hash Set**: detect existence or duplicates in O(1) time by storing seen values as you iterate.
 
-**Hash Map Grouping** — group items by a canonical key derived from their content. Useful when order is irrelevant and identity is defined by composition.
+**Hash Map Grouping**: group items by a canonical key derived from their content. Useful when order is irrelevant and identity is defined by composition.
 
-**Sliding Window** — maintain a contiguous window between two same-direction pointers. Expand right, contract left when a condition is violated. Used for longest or shortest substring or subarray problems.
+**Sliding Window**: maintain a contiguous window between two same-direction pointers. Expand right, contract left when a condition is violated. Used for longest or shortest substring or subarray problems.
 
-**Kadane's Algorithm** — single-pass dynamic programming. At each element, decide whether to extend the current running sum or start fresh. Tracks the best value seen throughout.
+**Kadane's Algorithm**: single-pass dynamic programming. At each element, decide whether to extend the current running sum or start fresh. Tracks the best value seen throughout.
 
-**Converging Two Pointers** — one pointer at each end of a sorted array moving toward each other. Move based on whether the current combined value is too high or too low. Requires sorted input.
+**Converging Two Pointers**: one pointer at each end of a sorted array moving toward each other. Move based on whether the current combined value is too high or too low. Requires sorted input.
 
 All solutions written in Python 3.
